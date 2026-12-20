@@ -1,4 +1,6 @@
-# Week 1 Report: ________________ (Murari369-star)
+# Week 1 Report: Nara Murari (Murari369-star)
+
+**Roll no:** 24B0369
 
 > Sections marked ⏳ need real LLM answers: Gemini 4 Hydrogen returned 503 "high demand" on the due date,
 > so they will be filled in as soon as the model is available. Full details for every number are in `WORK_LOG.md`.
