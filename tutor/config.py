@@ -25,6 +25,9 @@ BENCHMARK_DIR = ROOT / "benchmark"
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")
 LLM_API_KEY = os.getenv("LLM_API_KEY", "")
 LLM_MODEL = os.getenv("LLM_MODEL", "")
+# Optional, for "thinking" models such as gemini-4-hydrogen: how hard the model reasons before it
+# answers (e.g. "low", "high"). Empty = don't send it, so the provider's default is used.
+LLM_REASONING_EFFORT = os.getenv("LLM_REASONING_EFFORT", "")
 
 # Embedding model (runs locally via sentence-transformers)
 EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
